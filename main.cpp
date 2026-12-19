@@ -172,7 +172,8 @@ int count = 0;
 		double averageSales;
 		double highestSales = sales[0];
 		int winnerID = employee_ID[0];
-		
+		winnerName = employee_name[i];
+
 		for( int i = 0; i < count; i++ ){
 			
 			totalSales += sales[i];
@@ -191,7 +192,7 @@ int count = 0;
         cout << "Total Commission: " << totalComm << endl;
         cout << "Average Sales: " << averageSales << endl;
         cout << "Highest Sales: " << highestSales << endl;
-        cout << "Winner Employee ID: " << winnerID << endl;
+        cout << "Top Performer: " << winnerName << " (ID: " << winnerID << ")" << endl;
 		
 	}
 	
