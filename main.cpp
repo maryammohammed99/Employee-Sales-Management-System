@@ -172,7 +172,7 @@ int count = 0;
 		double averageSales;
 		double highestSales = sales[0];
 		int winnerID = employee_ID[0];
-		winnerName = employee_name[i];
+		winnerName = employee_name[0];
 
 		for( int i = 0; i < count; i++ ){
 			
@@ -183,6 +183,7 @@ int count = 0;
 				
 				highestSales = sales[i];
 				winnerID = employee_ID[i];
+   winnerName = employee_name[i];
 			}
 		}
 		averageSales = totalSales / count;
