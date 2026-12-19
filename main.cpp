@@ -75,6 +75,8 @@ int count = 0;
 		cout << "Invalid Sales. Please Enter Again: ";
        	cin >> sales[count];
 	}
+
+ cout << endl;
 	
 	count ++;
 		
