@@ -186,7 +186,7 @@ int count = 0;
 		}
 		averageSales = totalSales / count;
 		
-		cout << "sales summary: " << endl;
+		cout << "Sales Summary: " << endl;
 		cout << "Total Sales: " << totalSales << endl;
         cout << "Total Commission: " << totalComm << endl;
         cout << "Average Sales: " << averageSales << endl;
@@ -202,7 +202,7 @@ int count = 0;
 		do{
 			displayMenu();
 			
-		    cout << "Enter Your Choise: ";
+		    cout << "Enter Your Choice: ";
 		    cin >> choice;
 		    
 		    while ( choice < 1 || choice > 6 ){
@@ -220,8 +220,8 @@ int count = 0;
 			    displayRecords();
 				break;
 		    		case 3:
-					searchRecord(); 
-					break;
+					searchRecord();
+    break;
 		    			case 4: updateRecord();
 						break;
 		    				case 5: display_summary();
